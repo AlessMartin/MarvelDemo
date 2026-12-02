@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+  statuses: write
+
+jobs:
+  noop:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check run (triggers check_suite webhook)
+        run: echo ok
+
+      - name: Post commit status (triggers status webhook)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          gh api repos/${{ github.repository }}/statuses/$SHA \
+            -f state=success \
+            -f context=ci/fake-status \
+            -f description="Minimal status for webhook testing"
