@@ -3,6 +3,7 @@ name: CI
 on:
   push:
   pull_request:
+  merge_group:
 
 permissions:
   contents: read
@@ -12,6 +13,9 @@ jobs:
   noop:
     runs-on: ubuntu-latest
     steps:
+      - name: Keep checks pending so merge attempts hit the blocked path
+        run: sleep 120
+
       - name: Check run (triggers check_suite webhook)
         run: echo ok
 
