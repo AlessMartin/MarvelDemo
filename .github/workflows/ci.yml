@@ -27,4 +27,4 @@ jobs:
           gh api repos/${{ github.repository }}/statuses/$SHA \
             -f state=success \
             -f context=ci/fake-status \
-            -f description="Minimal status for webhook testing"
+            -f description="Minimal status for webhooks testing"
