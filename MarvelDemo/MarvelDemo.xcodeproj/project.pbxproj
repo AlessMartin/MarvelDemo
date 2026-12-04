@@ -28,6 +28,7 @@
 		BFB721D724507C1F00758333 /* Nuke in Frameworks */ = {isa = PBXBuildFile; productRef = BFB721D624507C1F00758333 /* Nuke */; };
 		BFB721D92450893700758333 /* CharacterDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB721D82450893700758333 /* CharacterDetailViewController.swift */; };
 		BFB721DB2450931300758333 /* CharacterDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFB721DA2450931300758333 /* CharacterDetailViewModel.swift */; };
+		BFBE97CC30C3370A00A58EA1 /* PrivateKit in Frameworks */ = {isa = PBXBuildFile; productRef = BFBE97CB30C3370A00A58EA1 /* PrivateKit */; };
 		BFDF9C0C2451F05B00E93F6C /* CharacterListViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDF9C0B2451F05B00E93F6C /* CharacterListViewModelTests.swift */; };
 		BFDF9C0E2451F36400E93F6C /* CharacterDetailViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFDF9C0D2451F36400E93F6C /* CharacterDetailViewModelTests.swift */; };
 /* End PBXBuildFile section */
@@ -78,6 +79,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				BFB721D724507C1F00758333 /* Nuke in Frameworks */,
+				BFBE97CC30C3370A00A58EA1 /* PrivateKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -222,6 +224,7 @@
 			name = MarvelDemo;
 			packageProductDependencies = (
 				BFB721D624507C1F00758333 /* Nuke */,
+				BFBE97CB30C3370A00A58EA1 /* PrivateKit */,
 			);
 			productName = MarvelDemo;
 			productReference = BF66339B244F1E8000F4D3E3 /* MarvelDemo.app */;
@@ -276,6 +279,7 @@
 			mainGroup = BF663392244F1E8000F4D3E3;
 			packageReferences = (
 				BFB721D524507C1F00758333 /* XCRemoteSwiftPackageReference "Nuke" */,
+				BFBE97CA30C3370A00A58EA1 /* XCRemoteSwiftPackageReference "PrivateKit" */,
 			);
 			productRefGroup = BF66339C244F1E8000F4D3E3 /* Products */;
 			projectDirPath = "";
@@ -602,6 +606,14 @@
 				minimumVersion = 13.2.0;
 			};
 		};
+		BFBE97CA30C3370A00A58EA1 /* XCRemoteSwiftPackageReference "PrivateKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AlessMartin/PrivateKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -609,6 +621,11 @@
 			isa = XCSwiftPackageProductDependency;
 			package = BFB721D524507C1F00758333 /* XCRemoteSwiftPackageReference "Nuke" */;
 			productName = Nuke;
+		};
+		BFBE97CB30C3370A00A58EA1 /* PrivateKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BFBE97CA30C3370A00A58EA1 /* XCRemoteSwiftPackageReference "PrivateKit" */;
+			productName = PrivateKit;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
