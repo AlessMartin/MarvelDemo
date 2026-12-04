@@ -1,5 +1,5 @@
 {
-  "originHash" : "8db810839d2e05d8fa43fe72481467e8e9f47bda8dad613e17d2b9a570e27109",
+  "originHash" : "40a136e25a1470f99ddcc045d2c53f415ce37473898cc94286382cc795beca18",
   "pins" : [
     {
       "identity" : "nuke",
@@ -8,6 +8,15 @@
       "state" : {
         "revision" : "30f7a7e72e0607d304fbf69c799474bd5fb6d1ce",
         "version" : "13.2.0"
+      }
+    },
+    {
+      "identity" : "privatekit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/AlessMartin/PrivateKit",
+      "state" : {
+        "revision" : "dc8d64d2ced960a2cb61487d324787bfffd5df83",
+        "version" : "1.0.0"
       }
     }
   ],
